@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Warsztat Samochodowy</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Warsztat Samochodowy</h1>
+        <button id="zmienTlo">Zmień kolor tła</button>
+        <h2>Nasze usługi</h2>
+        <ul id="listaUslug"></ul>
+        <h2>Logowanie</h2>
+        <input type="text" id="login" placeholder="Wpisz login">
+        <button onclick="zaloguj()">Zaloguj się</button>
+        <p id="powitanie"></p>
+        <div id="wizyta" style="display:none;">
+        <h3>Umów wizytę</h3>
+        <input type="date" id="dataWizyty">
+        <button onclick="umowWizyte()">Umów</button>
+        <p id="informacja"></p>
+        </div>
+        <h2>Hasło dnia</h2>
+        <p id="cytat"></p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

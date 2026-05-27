@@ -1,0 +1,18 @@
+body {
+    font-family: Arial;
+    text-align: center;
+}
+
+button {
+    padding: 10px;
+    margin: 10px;
+}
+
+input {
+    padding: 8px;
+}
+
+ul {
+    display: inline-block;
+    text-align: left;
+}
